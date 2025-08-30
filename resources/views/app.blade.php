@@ -4,6 +4,8 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
+        <meta name="naver-site-verification" content="5f9aca552df5998b41237b0f3b044e18415ceb32" />
+
         {{-- Inline script to detect system dark mode preference and apply it immediately --}}
         <script>
             (function() {
